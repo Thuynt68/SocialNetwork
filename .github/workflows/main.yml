@@ -19,4 +19,5 @@ jobs:
           distribution: 'temurin'
 
       - name: Run unit test
+         cd SocialNetworkBE
         run: mvn clean test
